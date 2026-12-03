@@ -1,18 +1,5 @@
 [
   {
-    "title": "Senior Technical Program Manager",
-    "company": "AMAZON ASIA-PACIFIC RESOURCES PRIVATE LIMITED",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "MCF",
-    "salaryMin": 15000,
-    "salaryMax": 22000,
-    "score": 38,
-    "isDream": true,
-    "postedDate": "2026-11-19",
-    "url": "https://www.mycareersfuture.gov.sg/job/a479d635103b678015c8a92db05dcb51"
-  },
-  {
     "title": "Senior Security Solution Architect, APJC Customer Security, APJC Customer Security",
     "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
     "role": "SA",
@@ -52,32 +39,6 @@
     "url": "https://www.mycareersfuture.gov.sg/job/49917c286c652354e67f6e27be64761c"
   },
   {
-    "title": "Technical Program Manager, Analytics & GenAI",
-    "company": "AMAZON ASIA-PACIFIC RESOURCES PRIVATE LIMITED",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "MCF",
-    "salaryMin": 8000,
-    "salaryMax": 14000,
-    "score": 36,
-    "isDream": true,
-    "postedDate": "2026-11-19",
-    "url": "https://www.mycareersfuture.gov.sg/job/1d6b419ac401a2329f330b37eb528a57"
-  },
-  {
-    "title": "Senior Technical Program Manager, APAC DC Delivery Operations",
-    "company": "Amazon Web Services (AWS)",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 36,
-    "isDream": true,
-    "postedDate": "2026-11-26",
-    "url": "https://www.linkedin.com/jobs/view/4479500998"
-  },
-  {
     "title": "Senior Technical Program Manager, APAC 3PDC Sub-Region Delivery",
     "company": "Google",
     "role": "TPM",
@@ -91,56 +52,17 @@
     "url": "https://www.linkedin.com/jobs/view/4489564288"
   },
   {
-    "title": "Senior Technical Program Manager, AI Outcome Engineering",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 34,
-    "isDream": true,
-    "postedDate": "2026-12-01",
-    "url": "https://www.linkedin.com/jobs/view/4496643044"
-  },
-  {
-    "title": "Technical Program Manager, Data Center Equipment Supply Chain",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 34,
-    "isDream": true,
-    "postedDate": "2026-11-13",
-    "url": "https://www.linkedin.com/jobs/view/4489572591"
-  },
-  {
-    "title": "Sr Technical Program Manager",
+    "title": "Senior Technical Program Manager, APAC DC Delivery Operations",
     "company": "Amazon Web Services (AWS)",
     "role": "TPM",
     "tier": "hyperscaler",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
-    "score": 34,
+    "score": 35,
     "isDream": true,
-    "postedDate": "2026-11-21",
-    "url": "https://www.linkedin.com/jobs/view/4485659060"
-  },
-  {
-    "title": "Technical Program Manager III, Amazon Leo Partner Services (ALPS)",
-    "company": "Amazon",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 34,
-    "isDream": true,
-    "postedDate": "2026-11-25",
-    "url": "https://www.linkedin.com/jobs/view/4479057902"
+    "postedDate": "2026-11-26",
+    "url": "https://www.linkedin.com/jobs/view/4479500998"
   },
   {
     "title": "Senior Technical Program Manager, Region Design",
@@ -182,17 +104,17 @@
     "url": "https://www.mycareersfuture.gov.sg/job/6a1f8fcc031dea545082f4f7772e9b8d"
   },
   {
-    "title": "Cloud Solution Architect-Digital Native",
-    "company": "Microsoft",
-    "role": "SA",
+    "title": "Technical Program Manager III, Amazon Leo Partner Services (ALPS)",
+    "company": "Amazon",
+    "role": "TPM",
     "tier": "hyperscaler",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 33,
     "isDream": true,
-    "postedDate": "2026-12-01",
-    "url": "https://www.linkedin.com/jobs/view/4480979413"
+    "postedDate": "2026-11-25",
+    "url": "https://www.linkedin.com/jobs/view/4479057902"
   },
   {
     "title": "Senior Director, Technical Business Development, Infrastructure Solutions",
@@ -219,6 +141,19 @@
     "isDream": true,
     "postedDate": "2026-11-27",
     "url": "https://www.linkedin.com/jobs/view/4470984803"
+  },
+  {
+    "title": "Sr Technical Program Manager",
+    "company": "Amazon Web Services (AWS)",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 31,
+    "isDream": true,
+    "postedDate": "2026-11-21",
+    "url": "https://www.linkedin.com/jobs/view/4485659060"
   },
   {
     "title": "Technical Program Management, Google Network Acquisition - Singapore",
@@ -273,6 +208,19 @@
     "url": "https://www.mycareersfuture.gov.sg/job/f04a645bf1051066fab02e6d1ab418c5"
   },
   {
+    "title": "Presales Solution Architect (AWS & Azure)",
+    "company": "WORLD PARTNERS SOLUTION PTE. LTD.",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 10000,
+    "salaryMax": 12000,
+    "score": 28,
+    "isDream": false,
+    "postedDate": "2026-12-03",
+    "url": "https://www.mycareersfuture.gov.sg/job/b350a70ceb38e0fc26f83e9120e02252"
+  },
+  {
     "title": "Presales Solution Architect",
     "company": "XTREMAX PTE. LTD.",
     "role": "PRESALES",
@@ -284,19 +232,6 @@
     "isDream": false,
     "postedDate": "2026-11-27",
     "url": "https://www.mycareersfuture.gov.sg/job/a1550be245f5a376b8d5aaacb08112af"
-  },
-  {
-    "title": "We’re Hiring! - Presales Solution Architect",
-    "company": "ITCAN PTE. LIMITED",
-    "role": "PRESALES",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 8000,
-    "salaryMax": 11000,
-    "score": 28,
-    "isDream": false,
-    "postedDate": "2026-11-25",
-    "url": "https://www.mycareersfuture.gov.sg/job/a5cb0c5662726ba348612c5cbc15e043"
   },
   {
     "title": "Presales Director / Manager- Cybersecurity",
@@ -312,7 +247,7 @@
     "url": "https://www.mycareersfuture.gov.sg/job/ac052a41b48ab01d00cdd59ba555ff34"
   },
   {
-    "title": "Manager, Business Development (5G)",
+    "title": "Microsoft Business Development Manager",
     "company": "Singtel",
     "role": "BD",
     "tier": "telco",
@@ -321,15 +256,15 @@
     "salaryMax": 0,
     "score": 28,
     "isDream": true,
-    "postedDate": "2026-11-26",
-    "url": "https://www.linkedin.com/jobs/view/4470486569"
+    "postedDate": "2026-12-02",
+    "url": "https://www.linkedin.com/jobs/view/4478656605"
   },
   {
     "title": "Solution Architect",
     "company": "SERVICENOW PTE. LTD.",
     "role": "SA",
     "tier": "tech",
-    "source": "BOTH",
+    "source": "MCF",
     "salaryMin": 16000,
     "salaryMax": 27000,
     "score": 27,
@@ -388,6 +323,19 @@
     "isDream": false,
     "postedDate": "2026-12-01",
     "url": "https://www.mycareersfuture.gov.sg/job/b441fa0e276479d0e274e3de014dc2b9"
+  },
+  {
+    "title": "Senior Solution Architect (Pre-Sales)",
+    "company": "PERSOL APAC",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 26,
+    "isDream": false,
+    "postedDate": "2026-11-24",
+    "url": "https://www.linkedin.com/jobs/view/4482697771"
   },
   {
     "title": "Senior ProServe Cloud Architect , Professional Services - ASEAN",
@@ -468,32 +416,6 @@
     "url": "https://www.linkedin.com/jobs/view/4486955173"
   },
   {
-    "title": "Senior Solution Architect (Pre-Sales)",
-    "company": "PERSOL APAC",
-    "role": "PRESALES",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 26,
-    "isDream": false,
-    "postedDate": "2026-11-24",
-    "url": "https://www.linkedin.com/jobs/view/4482697771"
-  },
-  {
-    "title": "Principal Datacenter Engineering Lease Program Manager",
-    "company": "MICROSOFT OPERATIONS PTE LTD",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "MCF",
-    "salaryMin": 9000,
-    "salaryMax": 17000,
-    "score": 25,
-    "isDream": false,
-    "postedDate": "2026-11-18",
-    "url": "https://www.mycareersfuture.gov.sg/job/36df2321ef32708a560d6604d4c630cb"
-  },
-  {
     "title": "Principal Consultant - Technical Project Manager",
     "company": "CAPCO CONSULTING SINGAPORE PTE. LTD.",
     "role": "TPM",
@@ -507,17 +429,17 @@
     "url": "https://www.mycareersfuture.gov.sg/job/6ce0b4e478eaa3d78573661296afcd96"
   },
   {
-    "title": "Sr. Solutions Architect, AWS SGP, AWS SGP",
-    "company": "Amazon Web Services (AWS)",
+    "title": "Principal Cyber Security Architect (Application Security)",
+    "company": "Dyson",
     "role": "SA",
-    "tier": "hyperscaler",
+    "tier": "enterprise",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 25,
     "isDream": false,
-    "postedDate": "2026-11-14",
-    "url": "https://www.linkedin.com/jobs/view/4455905903"
+    "postedDate": "2026-11-24",
+    "url": "https://www.linkedin.com/jobs/view/4469913340"
   },
   {
     "title": "Lead Cybersecurity Architect",
@@ -529,7 +451,7 @@
     "salaryMax": 0,
     "score": 25,
     "isDream": false,
-    "postedDate": "2026-11-12",
+    "postedDate": "2026-12-03",
     "url": "https://www.linkedin.com/jobs/view/4473543363"
   },
   {
@@ -546,19 +468,6 @@
     "url": "https://www.linkedin.com/jobs/view/4454096899"
   },
   {
-    "title": "Principal Cyber Security Architect (Application Security)",
-    "company": "Dyson",
-    "role": "SA",
-    "tier": "enterprise",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 25,
-    "isDream": false,
-    "postedDate": "2026-11-24",
-    "url": "https://www.linkedin.com/jobs/view/4469913340"
-  },
-  {
     "title": "Technical Project Manager - Edge Delivery, DCS (AI Infrastructure)",
     "company": "BYTEDANCE PTE. LTD.",
     "role": "TPM",
@@ -570,19 +479,6 @@
     "isDream": false,
     "postedDate": "2026-11-26",
     "url": "https://www.mycareersfuture.gov.sg/job/39c605fff583dce189054bc1b9ad447f"
-  },
-  {
-    "title": "Cloud Solution Architect - Big Data & AI (APAC - CTO Office)",
-    "company": "MICHAEL PAGE (PERSONNEL) PTE. LTD.",
-    "role": "SA",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 12000,
-    "salaryMax": 18000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-11-25",
-    "url": "https://www.mycareersfuture.gov.sg/job/f2ea055a10e3cd33ba703282b8707064"
   },
   {
     "title": "Presales Consultant - Network, Security or Cybersecurity (up to $8000 base + AWS + PB)",
@@ -637,16 +533,120 @@
     "url": "https://www.mycareersfuture.gov.sg/job/477704f75859fab9b71a493279c7a48f"
   },
   {
-    "title": "Lead Technical Program Manager, Markets Technology",
-    "company": "JPMorganChase",
+    "title": "Sr. Technology/Infrastructure Program Manager",
+    "company": "Dell Technologies",
     "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-11-21",
+    "url": "https://www.linkedin.com/jobs/view/4492870925"
+  },
+  {
+    "title": "Senior Technical Program Manager- DC Infra. delivery",
+    "company": "Oracle",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-02",
+    "url": "https://www.linkedin.com/jobs/view/4487482459"
+  },
+  {
+    "title": "APAC Partner Enablement - OneStream (Design &amp; Build Principal Delivery Manager)",
+    "company": "OneStream Software",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-11-13",
+    "url": "https://www.linkedin.com/jobs/view/4474506897"
+  },
+  {
+    "title": "Principal Program Manager, Commercial",
+    "company": "Circle",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-11-24",
+    "url": "https://www.linkedin.com/jobs/view/4484618979"
+  },
+  {
+    "title": "Infrastructure &amp; OT/IoT Solution Architect (GC/SW)",
+    "company": "ST Engineering",
+    "role": "SA",
     "tier": "enterprise",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 24,
     "isDream": false,
-    "postedDate": "2026-11-29",
-    "url": "https://www.linkedin.com/jobs/view/4444248866"
+    "postedDate": "2026-11-13",
+    "url": "https://www.linkedin.com/jobs/view/4489544263"
+  },
+  {
+    "title": "Technical Program Manager, AI Data Operations | Contract",
+    "company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
+    "role": "TPM",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 10000,
+    "salaryMax": 14000,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-11-27",
+    "url": "https://www.mycareersfuture.gov.sg/job/a7833f17608082b8660ab975e028a896"
+  },
+  {
+    "title": "Solution Architect, Supervision Platforms Div (Contract)",
+    "company": "Monetary Authority of Singapore",
+    "role": "SA",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 15000,
+    "salaryMax": 19000,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-11-27",
+    "url": "https://www.mycareersfuture.gov.sg/job/6c601f5aad93f31faa8aeba97db55ab1"
+  },
+  {
+    "title": "VCF Solution Architect",
+    "company": "PURVIEW ASIA PACIFIC PTE. LTD.",
+    "role": "SA",
+    "tier": "enterprise",
+    "source": "MCF",
+    "salaryMin": 16000,
+    "salaryMax": 24000,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-11-27",
+    "url": "https://www.mycareersfuture.gov.sg/job/95c7d0e968dabf75e2fd1ddf69affeab"
+  },
+  {
+    "title": "Technical Project Manager (OutSystems & Cloud Infrastructure)",
+    "company": "DADACONSULTANTS PTE. LTD.",
+    "role": "TPM",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 6600,
+    "salaryMax": 8000,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-11-23",
+    "url": "https://www.mycareersfuture.gov.sg/job/5bc1c3aad7d0535b59edd8591a29a6ad"
   }
 ]
