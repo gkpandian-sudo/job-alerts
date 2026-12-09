@@ -1,18 +1,5 @@
 [
   {
-    "title": "Senior Technical Program Manager, APAC DC Delivery Operations",
-    "company": "Amazon Web Services (AWS)",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 36,
-    "isDream": true,
-    "postedDate": "2026-11-26",
-    "url": "https://www.linkedin.com/jobs/view/4479500998"
-  },
-  {
     "title": "Senior Technical Program Manager, APAC 3PDC Sub-Region Delivery",
     "company": "Google",
     "role": "TPM",
@@ -26,56 +13,30 @@
     "url": "https://www.linkedin.com/jobs/view/4489564288"
   },
   {
-    "title": "Senior Technical Program Manager, AI Outcome Engineering",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 34,
-    "isDream": true,
-    "postedDate": "2026-12-01",
-    "url": "https://www.linkedin.com/jobs/view/4496643044"
-  },
-  {
-    "title": "Technical Program Manager, Applied AI",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 34,
-    "isDream": true,
-    "postedDate": "2026-12-03",
-    "url": "https://www.linkedin.com/jobs/view/4497153021"
-  },
-  {
-    "title": "Sr Technical Program Manager",
+    "title": "Senior Technical Program Manager, APAC DC Delivery Operations",
     "company": "Amazon Web Services (AWS)",
     "role": "TPM",
     "tier": "hyperscaler",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
-    "score": 34,
+    "score": 35,
     "isDream": true,
-    "postedDate": "2026-11-21",
-    "url": "https://www.linkedin.com/jobs/view/4485659060"
+    "postedDate": "2026-11-26",
+    "url": "https://www.linkedin.com/jobs/view/4479500998"
   },
   {
-    "title": "Technical Program Manager III, Amazon Leo Partner Services (ALPS)",
-    "company": "Amazon",
+    "title": "Technical Program Manager, DCNet Delivery, Global Network Delivery - Singapore",
+    "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
     "role": "TPM",
     "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
+    "source": "BOTH",
+    "salaryMin": 9000,
+    "salaryMax": 18000,
     "score": 34,
     "isDream": true,
-    "postedDate": "2026-11-25",
-    "url": "https://www.linkedin.com/jobs/view/4479057902"
+    "postedDate": "2026-11-26",
+    "url": "https://www.mycareersfuture.gov.sg/job/6f5d3b2fa3c15f02c5ca43a1aba7a333"
   },
   {
     "title": "Senior Technical Program Manager, Region Design",
@@ -104,8 +65,8 @@
     "url": "https://www.linkedin.com/jobs/view/4494360968"
   },
   {
-    "title": "Technical Program Manager, DCNet Delivery, Global Network Delivery",
-    "company": "Google",
+    "title": "Technical Program Manager III, Amazon Leo Partner Services (ALPS)",
+    "company": "Amazon",
     "role": "TPM",
     "tier": "hyperscaler",
     "source": "LinkedIn",
@@ -113,8 +74,8 @@
     "salaryMax": 0,
     "score": 33,
     "isDream": true,
-    "postedDate": "2026-11-24",
-    "url": "https://www.linkedin.com/jobs/view/4485730870"
+    "postedDate": "2026-11-25",
+    "url": "https://www.linkedin.com/jobs/view/4479057902"
   },
   {
     "title": "Network Planning Manager",
@@ -128,6 +89,32 @@
     "isDream": true,
     "postedDate": "2026-11-27",
     "url": "https://www.linkedin.com/jobs/view/4470984803"
+  },
+  {
+    "title": "Sr Technical Program Manager",
+    "company": "Amazon Web Services (AWS)",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 31,
+    "isDream": true,
+    "postedDate": "2026-11-21",
+    "url": "https://www.linkedin.com/jobs/view/4485659060"
+  },
+  {
+    "title": "Manager, Business Development (5G)",
+    "company": "Singtel",
+    "role": "BD",
+    "tier": "telco",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 29,
+    "isDream": true,
+    "postedDate": "2026-11-26",
+    "url": "https://www.linkedin.com/jobs/view/4470486569"
   },
   {
     "title": "Tech Infra Program Manager, Data Center Delivery",
@@ -169,19 +156,6 @@
     "url": "https://www.linkedin.com/jobs/view/4455785741"
   },
   {
-    "title": "Manager, Business Development (5G)",
-    "company": "Singtel",
-    "role": "BD",
-    "tier": "telco",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 28,
-    "isDream": true,
-    "postedDate": "2026-11-26",
-    "url": "https://www.linkedin.com/jobs/view/4470486569"
-  },
-  {
     "title": "Senior Consultant (Presales, Cybersecurity/Infra)",
     "company": "NCS Group",
     "role": "PRESALES",
@@ -208,17 +182,17 @@
     "url": "https://www.linkedin.com/jobs/view/4491103949"
   },
   {
-    "title": "Technical Program Manager, Hyperscale Infrastructure Delivery Acceleration – GPU Capacity Expansion",
-    "company": "Oracle",
-    "role": "TPM",
+    "title": "[LPS] Presales Solution Architect",
+    "company": "LPS",
+    "role": "PRESALES",
     "tier": "other",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 26,
     "isDream": false,
-    "postedDate": "2026-12-07",
-    "url": "https://www.linkedin.com/jobs/view/4496488851"
+    "postedDate": "2026-12-08",
+    "url": "https://www.linkedin.com/jobs/view/4491159619"
   },
   {
     "title": "Senior Solution Architect (Pre-Sales)",
@@ -232,6 +206,19 @@
     "isDream": false,
     "postedDate": "2026-11-24",
     "url": "https://www.linkedin.com/jobs/view/4482697771"
+  },
+  {
+    "title": "Technical Program Manager, Hyperscale Infrastructure Delivery Acceleration – GPU Capacity Expansion",
+    "company": "Oracle",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 25,
+    "isDream": false,
+    "postedDate": "2026-12-07",
+    "url": "https://www.linkedin.com/jobs/view/4496488851"
   },
   {
     "title": "Principal Cyber Security Architect (Application Security)",
@@ -273,6 +260,19 @@
     "url": "https://www.linkedin.com/jobs/view/4454096899"
   },
   {
+    "title": "Technical Program Manager, Network Infrastructure (OTN)",
+    "company": "BYTEDANCE PTE. LTD.",
+    "role": "TPM",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 10000,
+    "salaryMax": 20000,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-01",
+    "url": "https://www.mycareersfuture.gov.sg/job/b441fa0e276479d0e274e3de014dc2b9"
+  },
+  {
     "title": "Principal Technical Program Manager- DC Delivery",
     "company": "Oracle",
     "role": "TPM",
@@ -284,6 +284,19 @@
     "isDream": false,
     "postedDate": "2026-12-04",
     "url": "https://www.linkedin.com/jobs/view/4495744683"
+  },
+  {
+    "title": "Principal Program Manager- Data Center Project Control",
+    "company": "Oracle",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-08",
+    "url": "https://www.linkedin.com/jobs/view/4497473239"
   },
   {
     "title": "Sr. Technology/Infrastructure Program Manager",
@@ -299,30 +312,17 @@
     "url": "https://www.linkedin.com/jobs/view/4492870925"
   },
   {
-    "title": "APAC Partner Enablement - OneStream (Design &amp; Build Principal Delivery Manager)",
-    "company": "OneStream Software",
+    "title": "AI Data Center Development Manager",
+    "company": "Meta",
     "role": "TPM",
-    "tier": "other",
+    "tier": "hyperscaler",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-05",
-    "url": "https://www.linkedin.com/jobs/view/4474506897"
-  },
-  {
-    "title": "Customer Solution Architect / Presales Engineer (Connectivity &amp; Managed Services)",
-    "company": "SPTel Pte Ltd",
-    "role": "PRESALES",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-07",
-    "url": "https://www.linkedin.com/jobs/view/4498082640"
+    "isDream": true,
+    "postedDate": "2026-11-18",
+    "url": "https://www.linkedin.com/jobs/view/4428226721"
   },
   {
     "title": "Director/ Associate Director, Business Development (Telco Network APIs &amp; CPaaS)",
@@ -338,17 +338,30 @@
     "url": "https://www.linkedin.com/jobs/view/4499809996"
   },
   {
-    "title": "Cloud Architect, AWS Managed Services",
-    "company": "Amazon Web Services (AWS)",
-    "role": "SA",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
+    "title": "Network & Infrastructure Project Manager / Architect (Weekends, Shifts) #IKR",
+    "company": "RECRUIT EXPRESS PTE LTD",
+    "role": "NETWORK",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 6000,
+    "salaryMax": 12000,
     "score": 23,
     "isDream": false,
     "postedDate": "2026-12-04",
-    "url": "https://www.linkedin.com/jobs/view/4455796324"
+    "url": "https://www.mycareersfuture.gov.sg/job/17aec0f8aa33130ba37cf46d321c559d"
+  },
+  {
+    "title": "Lead Technical Program Manager, Markets Technology",
+    "company": "JPMORGAN CHASE BANK, N.A.",
+    "role": "TPM",
+    "tier": "enterprise",
+    "source": "MCF",
+    "salaryMin": 11000,
+    "salaryMax": 22000,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-12-01",
+    "url": "https://www.mycareersfuture.gov.sg/job/4e6b82a1d60101b59e8cbf044fd33284"
   },
   {
     "title": "Senior Solution Architect",
@@ -377,30 +390,43 @@
     "url": "https://www.linkedin.com/jobs/view/4479246665"
   },
   {
-    "title": "Technical Pre-Sales Consultant (Infrastructure)",
-    "company": "Kerry Consulting",
-    "role": "PRESALES",
+    "title": "Cloud Architect, AWS Managed Services",
+    "company": "Amazon Web Services (AWS)",
+    "role": "SA",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-12-04",
+    "url": "https://www.linkedin.com/jobs/view/4455796324"
+  },
+  {
+    "title": "Infrastructure Project Manager Oversight (PMO)",
+    "company": "Dexian Asia Pacific",
+    "role": "TPM",
+    "tier": "enterprise",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 23,
+    "isDream": false,
+    "postedDate": "2026-11-23",
+    "url": "https://www.linkedin.com/jobs/view/4492618762"
+  },
+  {
+    "title": "Principal Program Manager, Commercial",
+    "company": "Circle",
+    "role": "TPM",
     "tier": "other",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 23,
     "isDream": false,
-    "postedDate": "2026-12-07",
-    "url": "https://www.linkedin.com/jobs/view/4496415648"
-  },
-  {
-    "title": "Presales Technical Consultant (Network/Network Security)",
-    "company": "StarHub",
-    "role": "PRESALES",
-    "tier": "telco",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 23,
-    "isDream": false,
-    "postedDate": "2026-11-20",
-    "url": "https://www.linkedin.com/jobs/view/4328807747"
+    "postedDate": "2026-11-24",
+    "url": "https://www.linkedin.com/jobs/view/4484618979"
   },
   {
     "title": "Sr Staff Clinical Technical Program Manager, APAC",
@@ -416,17 +442,30 @@
     "url": "https://www.linkedin.com/jobs/view/4489602621"
   },
   {
-    "title": "Channel Sales Engineer ASEAN",
-    "company": "Cato Networks",
+    "title": "Presales Technical Consultant (Network/Network Security)",
+    "company": "StarHub",
     "role": "PRESALES",
-    "tier": "tech",
+    "tier": "telco",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
     "score": 22,
     "isDream": false,
-    "postedDate": "2026-12-02",
-    "url": "https://www.linkedin.com/jobs/view/4495194197"
+    "postedDate": "2026-11-20",
+    "url": "https://www.linkedin.com/jobs/view/4328807747"
+  },
+  {
+    "title": "Technical Pre-Sales Consultant (Infrastructure)",
+    "company": "Kerry Consulting",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 22,
+    "isDream": false,
+    "postedDate": "2026-12-07",
+    "url": "https://www.linkedin.com/jobs/view/4496415648"
   },
   {
     "title": "Lead Security Architect",
@@ -440,6 +479,19 @@
     "isDream": false,
     "postedDate": "2026-11-02",
     "url": "https://www.linkedin.com/jobs/view/4484813770"
+  },
+  {
+    "title": "Senior Project Delivery Manager, NVIS",
+    "company": "NVIDIA",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 22,
+    "isDream": false,
+    "postedDate": "2026-11-22",
+    "url": "https://www.linkedin.com/jobs/view/4485156922"
   },
   {
     "title": "Solution Architect - Cloud Infrastructure",
@@ -466,6 +518,19 @@
     "isDream": false,
     "postedDate": "2026-11-26",
     "url": "https://www.linkedin.com/jobs/view/4459931407"
+  },
+  {
+    "title": "Tencent Cloud –Principal Solution Architect – EdgeOne (Singapore)",
+    "company": "Tencent",
+    "role": "SA",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 21,
+    "isDream": false,
+    "postedDate": "2026-11-23",
+    "url": "https://www.linkedin.com/jobs/view/4493669549"
   },
   {
     "title": "Cybersecurity Architect",
@@ -505,6 +570,19 @@
     "isDream": false,
     "postedDate": "2026-12-07",
     "url": "https://www.linkedin.com/jobs/view/4499220937"
+  },
+  {
+    "title": "Onsite Technical Program Manager — Data Center Deployment (APAC)",
+    "company": "Nscale",
+    "role": "TPM",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 21,
+    "isDream": false,
+    "postedDate": "2026-12-06",
+    "url": "https://www.linkedin.com/jobs/view/4438557905"
   },
   {
     "title": "Technical Program Manager - Networking (APAC)",
@@ -559,8 +637,8 @@
     "url": "https://www.linkedin.com/jobs/view/4317997826"
   },
   {
-    "title": "Tencent Cloud –Principal Solution Architect – EdgeOne (Singapore)",
-    "company": "Tencent",
+    "title": "Network Security Architect",
+    "company": "Crédit Agricole CIB",
     "role": "SA",
     "tier": "other",
     "source": "LinkedIn",
@@ -568,85 +646,7 @@
     "salaryMax": 0,
     "score": 21,
     "isDream": false,
-    "postedDate": "2026-11-23",
-    "url": "https://www.linkedin.com/jobs/view/4493669549"
-  },
-  {
-    "title": "Principal Network Architect",
-    "company": "Digital Edge DC",
-    "role": "NETWORK",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 21,
-    "isDream": false,
-    "postedDate": "2026-11-10",
-    "url": "https://www.linkedin.com/jobs/view/4479348280"
-  },
-  {
-    "title": "GMP Measurement and Analytics Programs Lead, APAC LCS Agency and Third-Party Ecosystems",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 20,
-    "isDream": false,
-    "postedDate": "2026-12-02",
-    "url": "https://www.linkedin.com/jobs/view/4488691137"
-  },
-  {
-    "title": "SMTS Technical Program Manager",
-    "company": "GlobalFoundries",
-    "role": "TPM",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 20,
-    "isDream": false,
-    "postedDate": "2026-11-17",
-    "url": "https://www.linkedin.com/jobs/view/4487313445"
-  },
-  {
-    "title": "Senior Technical Program Manager",
-    "company": "Tata Consultancy Services",
-    "role": "TPM",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 20,
-    "isDream": false,
-    "postedDate": "2026-11-12",
-    "url": "https://www.linkedin.com/jobs/view/4489090317"
-  },
-  {
-    "title": "Technical Program Manager – Robotics &amp; Lab Operations",
-    "company": "Applied Materials South East Asia",
-    "role": "TPM",
-    "tier": "enterprise",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 20,
-    "isDream": false,
-    "postedDate": "2026-11-24",
-    "url": "https://www.linkedin.com/jobs/view/4493043276"
-  },
-  {
-    "title": "Technical Program Manager",
-    "company": "Resmed",
-    "role": "TPM",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 20,
-    "isDream": false,
-    "postedDate": "2026-12-04",
-    "url": "https://www.linkedin.com/jobs/view/4498529251"
+    "postedDate": "2026-11-20",
+    "url": "https://www.linkedin.com/jobs/view/4489216073"
   }
 ]
