@@ -26,29 +26,16 @@
     "url": "https://www.linkedin.com/jobs/view/4500031716"
   },
   {
-    "title": "Senior Technical Program Manager, Region Design",
-    "company": "MICROSOFT OPERATIONS PTE LTD",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "MCF",
-    "salaryMin": 9000,
-    "salaryMax": 17000,
-    "score": 36,
-    "isDream": true,
-    "postedDate": "2026-12-18",
-    "url": "https://www.mycareersfuture.gov.sg/job/654c19ac52418e331b2deb277c0bd0c3"
-  },
-  {
-    "title": "Technical Program Manager, Platform AI, Device Bring-Ups - Singapore",
+    "title": "Technical Program Manager, Platform AI - Singapore",
     "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
     "role": "TPM",
     "tier": "hyperscaler",
     "source": "BOTH",
     "salaryMin": 11500,
     "salaryMax": 23000,
-    "score": 36,
+    "score": 37,
     "isDream": true,
-    "postedDate": "2026-12-18",
+    "postedDate": "2026-12-21",
     "url": "https://www.mycareersfuture.gov.sg/job/f81728f196d09329c8c1080dc4109897"
   },
   {
@@ -63,6 +50,19 @@
     "isDream": true,
     "postedDate": "2026-12-11",
     "url": "https://www.mycareersfuture.gov.sg/job/96f1e840c7011052545ca59692da1b58"
+  },
+  {
+    "title": "Senior Technical Program Manager, Region Design",
+    "company": "MICROSOFT OPERATIONS PTE LTD",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "MCF",
+    "salaryMin": 9000,
+    "salaryMax": 17000,
+    "score": 36,
+    "isDream": true,
+    "postedDate": "2026-12-18",
+    "url": "https://www.mycareersfuture.gov.sg/job/654c19ac52418e331b2deb277c0bd0c3"
   },
   {
     "title": "Senior Technical Program Manager, APAC DC Delivery Operations",
@@ -91,7 +91,7 @@
     "url": "https://www.mycareersfuture.gov.sg/job/818d5d3e02a0d2e0340a3b6179f0aa33"
   },
   {
-    "title": "Technical Program Manager, Platform AI",
+    "title": "Technical Program Manager, Platform AI, Device Bring-Ups",
     "company": "Google",
     "role": "TPM",
     "tier": "hyperscaler",
@@ -100,8 +100,8 @@
     "salaryMax": 0,
     "score": 34,
     "isDream": true,
-    "postedDate": "2026-12-17",
-    "url": "https://www.linkedin.com/jobs/view/4502429080"
+    "postedDate": "2026-12-16",
+    "url": "https://www.linkedin.com/jobs/view/4502135446"
   },
   {
     "title": "Technical Program Manager III, Amazon Leo Partner Services (ALPS)",
@@ -208,17 +208,17 @@
     "url": "https://www.linkedin.com/jobs/view/4470984803"
   },
   {
-    "title": "Principal Project Manager",
-    "company": "Microsoft",
-    "role": "TPM",
-    "tier": "hyperscaler",
+    "title": "Regional Cyber Security Presales and Solution Architect",
+    "company": "Thales",
+    "role": "PRESALES",
+    "tier": "other",
     "source": "LinkedIn",
     "salaryMin": 0,
     "salaryMax": 0,
-    "score": 29,
-    "isDream": true,
-    "postedDate": "2026-12-19",
-    "url": "https://www.linkedin.com/jobs/view/4488172567"
+    "score": 30,
+    "isDream": false,
+    "postedDate": "2026-12-14",
+    "url": "https://www.linkedin.com/jobs/view/4502200712"
   },
   {
     "title": "Principal Cyber Security Architect (Infrastructure &amp; Manufacturing)",
@@ -232,6 +232,19 @@
     "isDream": false,
     "postedDate": "2026-12-17",
     "url": "https://www.linkedin.com/jobs/view/4479259509"
+  },
+  {
+    "title": "Principal Project Manager",
+    "company": "Microsoft",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 29,
+    "isDream": true,
+    "postedDate": "2026-12-19",
+    "url": "https://www.linkedin.com/jobs/view/4488172567"
   },
   {
     "title": "Presales Consultant | Solution Architect #IFL",
@@ -416,6 +429,32 @@
     "url": "https://www.mycareersfuture.gov.sg/job/d4e4f5c161f1f5c15e819df8ffcc4f83"
   },
   {
+    "title": "[LPS] Presales Solution Architect",
+    "company": "LPS",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 26,
+    "isDream": false,
+    "postedDate": "2026-12-08",
+    "url": "https://www.linkedin.com/jobs/view/4491159619"
+  },
+  {
+    "title": "Presales Solutions Architect (Electronic Security Systems)",
+    "company": "Certis",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 26,
+    "isDream": false,
+    "postedDate": "2026-12-17",
+    "url": "https://www.linkedin.com/jobs/view/4502355487"
+  },
+  {
     "title": "Presales Solutions Architect (Singapore)",
     "company": "PhoenixAI (the original creator of the StarRocks Project)",
     "role": "PRESALES",
@@ -453,19 +492,6 @@
     "isDream": false,
     "postedDate": "2026-12-18",
     "url": "https://www.mycareersfuture.gov.sg/job/be96a0fe7ee6112f38233311b173039b"
-  },
-  {
-    "title": "Principal Solution Architect - IT Consulting",
-    "company": "MICHAEL PAGE (PERSONNEL) PTE. LTD.",
-    "role": "SA",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 10000,
-    "salaryMax": 12000,
-    "score": 25,
-    "isDream": false,
-    "postedDate": "2026-12-11",
-    "url": "https://www.mycareersfuture.gov.sg/job/b122f295dee43f4df2e2eb85c7c3fd6e"
   },
   {
     "title": "Infrastructure Project Manager",
@@ -546,6 +572,19 @@
     "url": "https://www.mycareersfuture.gov.sg/job/d18190cbd9884cf449b76f7420335cc1"
   },
   {
+    "title": "Solution Architect/ Technical Senior Manager",
+    "company": "ST ENGINEERING URBAN SOLUTIONS LTD.",
+    "role": "SA",
+    "tier": "enterprise",
+    "source": "MCF",
+    "salaryMin": 10000,
+    "salaryMax": 13000,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-21",
+    "url": "https://www.mycareersfuture.gov.sg/job/50c0df7ebf7034bbf7365c3a540d1ad6"
+  },
+  {
     "title": "Principal Data & AI Solution Architect",
     "company": "FUJITSU ASIA PTE LTD",
     "role": "SA",
@@ -581,8 +620,21 @@
     "salaryMax": 8000,
     "score": 24,
     "isDream": false,
-    "postedDate": "2026-12-16",
-    "url": "https://www.mycareersfuture.gov.sg/job/0fb9913dc5efca94c4d097fca006b026"
+    "postedDate": "2026-12-21",
+    "url": "https://www.mycareersfuture.gov.sg/job/8c0ca3654af2533cba62004686bdd400"
+  },
+  {
+    "title": "Business Development Director (BFSI)",
+    "company": "SCIENTE INTERNATIONAL PTE. LTD.",
+    "role": "BD",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 8000,
+    "salaryMax": 14000,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-21",
+    "url": "https://www.mycareersfuture.gov.sg/job/bc2fdb82fb4b40fab3d09d268a4fb984"
   },
   {
     "title": "Technical Pre-Sales Engineer (Infrastructure Solutions)",
@@ -596,57 +648,5 @@
     "isDream": false,
     "postedDate": "2026-12-04",
     "url": "https://www.mycareersfuture.gov.sg/job/b1bd521378f8bba99f3eb5d2740dc340"
-  },
-  {
-    "title": "Regional Business Development Manager (Data Centre & IT Infrastructure)",
-    "company": "EZSVS SINGAPORE (PTE.) LTD.",
-    "role": "INFRA_BD",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 7000,
-    "salaryMax": 10000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-10",
-    "url": "https://www.mycareersfuture.gov.sg/job/48021e9ea85e5376d6a7ede21ab6c591"
-  },
-  {
-    "title": "Information Technology - Principal Technologist (Application Security Architect)",
-    "company": "SINGAPORE AIRLINES LIMITED",
-    "role": "SA",
-    "tier": "enterprise",
-    "source": "BOTH",
-    "salaryMin": 12000,
-    "salaryMax": 24000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-04",
-    "url": "https://www.mycareersfuture.gov.sg/job/314ec6cdc634e2d71f07f15f4a8ee739"
-  },
-  {
-    "title": "Senior Lead Cybersecurity Architect",
-    "company": "DYMON ASIA CAPITAL (SINGAPORE) PTE. LTD.",
-    "role": "SA",
-    "tier": "enterprise",
-    "source": "BOTH",
-    "salaryMin": 12000,
-    "salaryMax": 21000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-09",
-    "url": "https://www.mycareersfuture.gov.sg/job/d3a0a100316169ec6a2f85306d3319cc"
-  },
-  {
-    "title": "Infrastructure Project Manager (Patch Management System)",
-    "company": "CORNERSTONE GLOBAL PARTNERS PTE. LTD.",
-    "role": "INFRA",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 8000,
-    "salaryMax": 10000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-15",
-    "url": "https://www.mycareersfuture.gov.sg/job/86113f3bc514a0d991d6715894262177"
   }
 ]
