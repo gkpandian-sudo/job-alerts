@@ -26,6 +26,19 @@
     "url": "https://www.mycareersfuture.gov.sg/job/f81728f196d09329c8c1080dc4109897"
   },
   {
+    "title": "Technical Program Manager, Offsite Infrastructure Delivery",
+    "company": "Google",
+    "role": "TPM",
+    "tier": "hyperscaler",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 37,
+    "isDream": true,
+    "postedDate": "2026-12-03",
+    "url": "https://www.linkedin.com/jobs/view/4489050433"
+  },
+  {
     "title": "Data Center Network Delivery Manager, APAC - Singapore",
     "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
     "role": "NETWORK",
@@ -130,19 +143,6 @@
     "url": "https://www.mycareersfuture.gov.sg/job/9d4d0efcacfdfcd1269b90e165913b46"
   },
   {
-    "title": "Technical Program Manager, Energy Asset Delivery and Management",
-    "company": "Google",
-    "role": "TPM",
-    "tier": "hyperscaler",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 33,
-    "isDream": true,
-    "postedDate": "2026-12-16",
-    "url": "https://www.linkedin.com/jobs/view/4494360968"
-  },
-  {
     "title": "Principal Security Solutions Architect, FSI Security and Compliance APJ , FSI Security and Compliance",
     "company": "AMAZON WEB SERVICES SINGAPORE PRIVATE LIMITED",
     "role": "SA",
@@ -206,19 +206,6 @@
     "isDream": true,
     "postedDate": "2026-12-22",
     "url": "https://www.mycareersfuture.gov.sg/job/c5620172804317624c35ab38b9b4db6a"
-  },
-  {
-    "title": "Regional Cyber Security Presales and Solution Architect",
-    "company": "Thales",
-    "role": "PRESALES",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 30,
-    "isDream": false,
-    "postedDate": "2026-12-14",
-    "url": "https://www.linkedin.com/jobs/view/4502200712"
   },
   {
     "title": "Principal Cyber Security Architect (Infrastructure &amp; Manufacturing)",
@@ -390,6 +377,19 @@
     "url": "https://www.mycareersfuture.gov.sg/job/4e6b82a1d60101b59e8cbf044fd33284"
   },
   {
+    "title": "Business Development Director / Manager (ICT Infrastructure & Systems Integration)",
+    "company": "HR SG PTE. LTD.",
+    "role": "INFRA_BD",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 6000,
+    "salaryMax": 8000,
+    "score": 26,
+    "isDream": false,
+    "postedDate": "2026-12-23",
+    "url": "https://www.mycareersfuture.gov.sg/job/71c0149ce05aa0c7f8a068a741bd4903"
+  },
+  {
     "title": "Senior Solution Architect (Pre-Sales)",
     "company": "PERSOL APAC",
     "role": "PRESALES",
@@ -403,17 +403,17 @@
     "url": "https://www.linkedin.com/jobs/view/4482697771"
   },
   {
-    "title": "Business Development Director / Manager (ICT Infrastructure & Systems Integration)",
-    "company": "HR SG PTE. LTD.",
-    "role": "INFRA_BD",
+    "title": "Presales Solution Architect (AWS & Azure)",
+    "company": "WORLD PARTNERS SOLUTION PTE. LTD.",
+    "role": "PRESALES",
     "tier": "other",
     "source": "MCF",
-    "salaryMin": 6000,
-    "salaryMax": 8000,
+    "salaryMin": 10000,
+    "salaryMax": 12000,
     "score": 26,
     "isDream": false,
-    "postedDate": "2026-12-23",
-    "url": "https://www.mycareersfuture.gov.sg/job/71c0149ce05aa0c7f8a068a741bd4903"
+    "postedDate": "2026-12-03",
+    "url": "https://www.mycareersfuture.gov.sg/job/b350a70ceb38e0fc26f83e9120e02252"
   },
   {
     "title": "Network Solutions Architect (Presales & Delivery)",
@@ -468,30 +468,17 @@
     "url": "https://www.mycareersfuture.gov.sg/job/3930ac73b99920f8ae608ad21ca57e2b"
   },
   {
-    "title": "ServiceNow Solution Architect, Manager / Associate Director",
-    "company": "KPMG SERVICES PTE. LTD.",
+    "title": "Cloud Architect (Cloud Infrastructure)",
+    "company": "RECRUIT EXPRESS PTE LTD",
     "role": "SA",
     "tier": "other",
     "source": "MCF",
-    "salaryMin": 9000,
-    "salaryMax": 17000,
+    "salaryMin": 8000,
+    "salaryMax": 12000,
     "score": 25,
     "isDream": false,
-    "postedDate": "2026-12-18",
-    "url": "https://www.mycareersfuture.gov.sg/job/be96a0fe7ee6112f38233311b173039b"
-  },
-  {
-    "title": "Infrastructure Project Manager",
-    "company": "NICOLL CURTIN TECHNOLOGY PTE. LTD.",
-    "role": "INFRA",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 12000,
-    "salaryMax": 15000,
-    "score": 25,
-    "isDream": false,
-    "postedDate": "2026-12-14",
-    "url": "https://www.mycareersfuture.gov.sg/job/2e2eafda9fed6dacb5b7bde1311dda56"
+    "postedDate": "2026-12-24",
+    "url": "https://www.mycareersfuture.gov.sg/job/4e9ba545752fbd80fe413d8ea6dd2951"
   },
   {
     "title": "Senior Cloud Solutions Architect (AWS Pre-Sales)",
@@ -520,6 +507,19 @@
     "url": "https://www.linkedin.com/jobs/view/4469913340"
   },
   {
+    "title": "Presales Solutions Architect (Electronic Security Systems)",
+    "company": "Certis",
+    "role": "PRESALES",
+    "tier": "other",
+    "source": "LinkedIn",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "score": 25,
+    "isDream": false,
+    "postedDate": "2026-12-17",
+    "url": "https://www.linkedin.com/jobs/view/4503475456"
+  },
+  {
     "title": "Lead Cybersecurity Architect",
     "company": "JPMorganChase",
     "role": "SA",
@@ -529,21 +529,8 @@
     "salaryMax": 0,
     "score": 25,
     "isDream": false,
-    "postedDate": "2026-12-03",
+    "postedDate": "2026-12-24",
     "url": "https://www.linkedin.com/jobs/view/4473543363"
-  },
-  {
-    "title": "Principal Application Security Architect (Cybersecurity &amp; AI Security)",
-    "company": "GTS Consulting",
-    "role": "SA",
-    "tier": "other",
-    "source": "LinkedIn",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "score": 25,
-    "isDream": false,
-    "postedDate": "2026-12-12",
-    "url": "https://www.linkedin.com/jobs/view/4501721709"
   },
   {
     "title": "Technical Project Manager - Edge Delivery, DCS (AI Infrastructure)",
@@ -559,6 +546,19 @@
     "url": "https://www.mycareersfuture.gov.sg/job/d18190cbd9884cf449b76f7420335cc1"
   },
   {
+    "title": "Technical Project Manager III, Markets Global Middle Office Technology",
+    "company": "JPMORGAN CHASE BANK, N.A.",
+    "role": "TPM",
+    "tier": "enterprise",
+    "source": "MCF",
+    "salaryMin": 9000,
+    "salaryMax": 18000,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-11",
+    "url": "https://www.mycareersfuture.gov.sg/job/7f08d06a6c83fa539aead1d77acc73a2"
+  },
+  {
     "title": "Solution Architect/ Technical Senior Manager",
     "company": "ST ENGINEERING URBAN SOLUTIONS LTD.",
     "role": "SA",
@@ -570,32 +570,6 @@
     "isDream": false,
     "postedDate": "2026-12-21",
     "url": "https://www.mycareersfuture.gov.sg/job/50c0df7ebf7034bbf7365c3a540d1ad6"
-  },
-  {
-    "title": "Principal Data & AI Solution Architect",
-    "company": "FUJITSU ASIA PTE LTD",
-    "role": "SA",
-    "tier": "enterprise",
-    "source": "MCF",
-    "salaryMin": 7000,
-    "salaryMax": 9500,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-17",
-    "url": "https://www.mycareersfuture.gov.sg/job/1f9cf2df10e091ec3bafb6ace0435218"
-  },
-  {
-    "title": "Cloud Solution Architect – Azure Infrastructure (Government on Commercial Cloud)",
-    "company": "ERP21 PTE LTD",
-    "role": "SA",
-    "tier": "other",
-    "source": "MCF",
-    "salaryMin": 6000,
-    "salaryMax": 13000,
-    "score": 24,
-    "isDream": false,
-    "postedDate": "2026-12-17",
-    "url": "https://www.mycareersfuture.gov.sg/job/703b31c823dddb09fb8751ef97f2a709"
   },
   {
     "title": "Presales Consultant - Network, Security or Cybersecurity (up to $8000 base + AWS + PB)",
@@ -648,5 +622,31 @@
     "isDream": false,
     "postedDate": "2026-12-10",
     "url": "https://www.mycareersfuture.gov.sg/job/48021e9ea85e5376d6a7ede21ab6c591"
+  },
+  {
+    "title": "Technical Project Manager – IT Infrastructure",
+    "company": "INFRASOFT TECHNOLOGIES PTE LTD",
+    "role": "TPM",
+    "tier": "other",
+    "source": "MCF",
+    "salaryMin": 9500,
+    "salaryMax": 13500,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-14",
+    "url": "https://www.mycareersfuture.gov.sg/job/c6472e92cdba7053d629b75dc436816a"
+  },
+  {
+    "title": "Technical Project Manager - IT Infrastructure",
+    "company": "PURVIEW ASIA PACIFIC PTE. LTD.",
+    "role": "TPM",
+    "tier": "enterprise",
+    "source": "MCF",
+    "salaryMin": 8000,
+    "salaryMax": 12000,
+    "score": 24,
+    "isDream": false,
+    "postedDate": "2026-12-11",
+    "url": "https://www.mycareersfuture.gov.sg/job/7134ec8f878a99a0ae88b3893a62d619"
   }
 ]
